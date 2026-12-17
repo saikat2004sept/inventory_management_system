@@ -88,4 +88,4 @@ Through this project, I gained practical experience in:
 
 **Project Type:** SQL Database Project
 
-**Author:** Your Name
+**Author:** Saikat Ghosh 
