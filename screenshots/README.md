@@ -4,4 +4,4 @@ and automatic inventory stock management.
 
 After inserting data in customers and products tables, it looks like this:
 
-![Initial Product Stock](screenshots/triggers_functioning_check/initial_product_stock.png)
+![Initial Product Stock](screenshots/triggers_functioning_check/initial_product_stocks.png)
