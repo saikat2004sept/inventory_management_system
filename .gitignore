@@ -1,0 +1,20 @@
+# Temporary and backup files
+*.tmp
+*.bak
+*.old
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor temporary files
+*.swp
+*.swo
+
+# Environment and private configuration
+.env
+.env.*
